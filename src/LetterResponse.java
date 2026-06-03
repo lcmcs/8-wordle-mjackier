@@ -1,0 +1,3 @@
+public enum LetterResponse {
+    CORRECT_LOCATION, WRONG_LOCATION, WRONG_LETTER
+}
